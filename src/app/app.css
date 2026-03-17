@@ -1,0 +1,25 @@
+:host {
+  display: block;
+  font-family: Arial, sans-serif;
+}
+
+.conteudo {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+section {
+  margin-bottom: 24px;
+}
+
+.lista-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.mensagem {
+  margin-top: 12px;
+  font-weight: bold;
+}

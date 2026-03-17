@@ -1,0 +1,12 @@
+.caro {
+  color: red;
+}
+
+input {
+  display: block;
+  margin-bottom: 8px;
+}
+
+button {
+  margin-bottom: 16px;
+}

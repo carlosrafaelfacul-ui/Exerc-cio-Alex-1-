@@ -1,0 +1,6 @@
+<article class="card">
+  <h3>{{ nome() }}</h3>
+  <p>Preco: {{ preco() | currency:'BRL' }}</p>
+  <p>{{ disponivel() ? 'Em estoque' : 'Indisponivel' }}</p>
+  <button type="button" (click)="emitirCompra()">Comprar</button>
+</article>

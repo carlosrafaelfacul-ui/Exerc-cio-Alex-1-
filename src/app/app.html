@@ -1,0 +1,31 @@
+<app-header></app-header>
+
+<main class="conteudo">
+  <app-home></app-home>
+
+  <section>
+    <h2>Produtos</h2>
+
+    <div class="lista-cards">
+      @for (produto of produtos; track produto.nome) {
+        <app-card-produto
+          [nome]="produto.nome"
+          [preco]="produto.preco"
+          [disponivel]="produto.disponivel"
+          (comprar)="comprarProduto($event)"
+        ></app-card-produto>
+      }
+    </div>
+
+    @if (mensagemCompra) {
+      <p class="mensagem">{{ mensagemCompra }}</p>
+    }
+  </section>
+
+  <section>
+    <h2>Cadastro de Produtos</h2>
+    <app-formulario-produto></app-formulario-produto>
+  </section>
+</main>
+
+<app-footer></app-footer>

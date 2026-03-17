@@ -1,0 +1,24 @@
+<div>
+  <p>Voce esta cadastrando: {{ nome }}</p>
+
+  <label for="nome">Nome</label>
+  <input id="nome" type="text" [(ngModel)]="nome" />
+
+  <label for="preco">Preco</label>
+  <input
+    id="preco"
+    type="number"
+    [(ngModel)]="preco"
+    [class.caro]="preco > 500"
+  />
+
+  <button type="button" [disabled]="!nome.trim()" (click)="salvarProduto()">
+    Salvar
+  </button>
+
+  <h3>Lista de produtos</h3>
+
+  @for (produto of produtos; track produto.nome + produto.preco) {
+    <p>{{ produto.nome }} - {{ produto.preco | currency:'BRL' }}</p>
+  }
+</div>
